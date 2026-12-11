@@ -1,36 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+📩 Contact Form – Next.js
+-
+A modern contact form web application built using Next.js, React, MongoDB, and Tailwind CSS. This project provides a foundation for collecting and managing user contact information through a web-based interface.
 
-## Getting Started
-
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+🚀 Features
+Modern UI: Clean and responsive user interface.
+Next.js: Built using the Next.js framework.
+React: Component-based frontend architecture.
+MongoDB Integration: Database connectivity using Mongoose.
+Tailwind CSS: Styling with a utility-first CSS framework.
+Responsive Design: Designed to work across different screen sizes.
+🛠️ Tech Stack
+Technology	Purpose
+Next.js 16	React framework
+React 19	Frontend library
+MongoDB	Database
+Mongoose	MongoDB object modeling
+Tailwind CSS 4	Styling
+JavaScript	Programming language
+📂 Project Structure
+```
+Contact_Form_Next/
+│
+├── actions/
+├── app/
+├── components/
+├── lib/
+├── public/
+│
+├── .gitignore
+├── eslint.config.mjs
+├── jsconfig.json
+├── next.config.mjs
+├── package.json
+├── package-lock.json
+└── README.md
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+⚙️ Installation & Setup
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Follow these steps to run the project locally.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Clone the Repository
+```
+git clone https://github.com/Tapanpatel31/Contact_Form_Next.git
+```
+3. Navigate to the Project Directory
+```
+cd Contact_Form_Next
+```
+4. Install Dependencies
+```
+npm install
+```
+5. Configure Environment Variables
+Create a .env.local file in the root directory.
 
-## Learn More
+Add your MongoDB connection string if required by the application's database configuration:
 
-To learn more about Next.js, take a look at the following resources:
+env 
+```
+MONGODB_URI=your_mongodb_connection_string
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Replace the placeholder with your actual MongoDB connection string.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+5. Run the Development Server
+```
+npm run dev
+```
+6. Open in Browser
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Visit:
+```
+http://localhost:3000
+```
