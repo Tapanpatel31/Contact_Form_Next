@@ -3,20 +3,21 @@
 A modern contact form web application built using Next.js, React, MongoDB, and Tailwind CSS. This project provides a foundation for collecting and managing user contact information through a web-based interface.
 
 🚀 Features
-Modern UI: Clean and responsive user interface.
-Next.js: Built using the Next.js framework.
-React: Component-based frontend architecture.
-MongoDB Integration: Database connectivity using Mongoose.
-Tailwind CSS: Styling with a utility-first CSS framework.
-Responsive Design: Designed to work across different screen sizes.
+1. Modern UI: Clean and responsive user interface.
+2. Next.js: Built using the Next.js framework.
+3. React: Component-based frontend architecture.
+4. MongoDB Integration: Database connectivity using Mongoose.
+5. Tailwind CSS: Styling with a utility-first CSS framework.
+6. Responsive Design: Designed to work across different screen sizes.
+
 🛠️ Tech Stack
-Technology	Purpose
-Next.js 16	React framework
-React 19	Frontend library
-MongoDB	Database
-Mongoose	MongoDB object modeling
-Tailwind CSS 4	Styling
-JavaScript	Programming language
+1. Next.js  React framework
+2. React    Frontend library
+3. MongoDB	Database
+4. Mongoose	MongoDB object modeling
+5. TailwindCSS  Styling
+6. JavaScript	Programming language
+
 📂 Project Structure
 ```
 Contact_Form_Next/
